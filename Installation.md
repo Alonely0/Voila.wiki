@@ -1,0 +1,1 @@
+You can install Voila by cloning the repository and compiling, or by executing `cargo install voila` (which essentially does the same). There will be prebuilt binaries soon!
