@@ -1,1 +1,0 @@
-Voila's documentation is hosted using GH Wiki, here you'll find everything you need to know to start using Voila!
