@@ -6,5 +6,6 @@
   * [Variables](https://github.com/Alonely0/Voila/wiki/Variables)
   * [Cycles](https://github.com/Alonely0/Voila/wiki/Cycles)
     * [Operations](https://github.com/Alonely0/Voila/wiki/Operations)
+  * [Examples](https://github.com/Alonely0/Voila/wiki/Examples)
 * [Safety](https://github.com/Alonely0/Voila/wiki/Safety)
 * [CLI flags](https://github.com/Alonely0/Voila/wiki/Flags)
