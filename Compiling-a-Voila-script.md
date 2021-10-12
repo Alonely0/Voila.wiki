@@ -2,6 +2,6 @@ Even though Voila scripts are interpreted, it's possible to compile them in a si
 
 Note that you'll need these dependencies:
 * [Git](https://git-scm.com/): Necessary to download the source.
-* [Cargo nightly](https://www.rust-lang.org/tools/install): Rust compiler
+* [Cargo nightly](https://www.rust-lang.org/tools/install): Rust compiler with nightly features enabled
 
 ***Disclaimer: It's not a real compiler, but the interpreter embedded with the AST (your code) in a separated binary, but for practical purposes it doesn't matter.***
