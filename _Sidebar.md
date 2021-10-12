@@ -9,4 +9,4 @@
   * [Examples](https://github.com/Alonely0/Voila/wiki/Examples)
 * [Safety](https://github.com/Alonely0/Voila/wiki/Safety)
 * [CLI flags](https://github.com/Alonely0/Voila/wiki/Flags)
-* [Compiling](https://github.com/Alonely0/Voila/wiki/Compiling-a-Voila-script)
+* [Compiling scripts](https://github.com/Alonely0/Voila/wiki/Compiling-a-Voila-script)
