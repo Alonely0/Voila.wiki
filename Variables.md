@@ -10,6 +10,8 @@ This is the list of available variables:
   * `elf`: true if the file is compliant to the Executable & Linkable Format (else false)
   * `txt`: true if the file is a valid text file (else false)
   * `hidden`: true if the file is hidden (else false)
+  * `content`: file's content
+  * `line=N`: N line of the file. If N is bigger than file's line count its value will be empty.
   * `size=tb`: file size in terabytes
   * `size=gb`: file size in gigabytes
   * `size=mb`: file size in megabytes
