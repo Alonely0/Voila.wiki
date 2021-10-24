@@ -11,7 +11,7 @@ Now let's talk about precedence, it's like chaining conditionals, and again, any
   * `&&`: Will only yield true if the conditionals between it are both true.
   * `||`: Will yield true if any of the conditional between it are so.
 
-So we can make up some "complex" conditional: `@name == awesome_file && @elf != true`. It will be true if `@name` is exactly `awesome_file`, and `@elf` evaluates to `false`.
+Now we can make a "complex" conditional: `@name == awesome_file && @elf != true`. It will be true if `@name` is exactly `awesome_file`, and `@elf` evaluates to `false`.
 
 We've only seen 2 operators, here is the list with all of them:
   * `==`: true if the first value matches the second
