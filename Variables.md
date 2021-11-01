@@ -1,6 +1,6 @@
 Variables are those stuff that start with an `@`. They are dynamic values that change depending on the properties of the file they evaluate, like the name or the size. If you enter something after an `@` and it isn't a valid variable name, it will be ignored.
 
-This is the list of available variables:
+#### Available variables:
   * `name`: filename
   * `path`: absolute path
   * `parent`: absolute path to file's directory
