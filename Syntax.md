@@ -14,6 +14,6 @@ String ::= TEXT | [' "] RAWTEXT [' "]
 
 [Voila_script](https://github.com/Alonely0/Voila/wiki/Examples) ::= 1*Target
 
-Voila's syntax is composed of a binary conditional statement, followed by the operations, delimited within curly brackets. These are separated into cycles. A cycle is an iteration between all directory files, the operations in every cycle are executed if the file matches the conditional. Operations do execute in parallel, and cycles do execute consecutively. Cycles are separated with `;`, and operations' arguments are separated with `,`. Variables' prefix is `@`, and its value changes to the file that is evaluating. For a more intuitive explanation, go to the "Examples" section.
+Voila's syntax is composed of a binary conditional statement, followed by the operations, delimited within curly brackets. These are separated into cycles. A cycle is an iteration between all directory files, the operations in every cycle are executed if the file matches the conditional. Operations do execute in parallel, and cycles do execute consecutively. Cycles are separated with `;`, and operations' arguments are separated with `,`. Variables' prefix is `@`, and its value changes to the file that is evaluating. Everything within quotes (`'` or `"`) will be directly treated as raw and won't evaluate to any variable or other token. For a more intuitive explanation, go to the "Examples" section.
 
 This might seem a little confusing, but just keep reading, and you'll see how everything becomes saner.
