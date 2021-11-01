@@ -1,7 +1,7 @@
 An operation is some change that you can make to a file, either creating, accessing or modifying.
 Operations aren't very far away from functions in most programming languages, they have an identifier (the name), and between brackets the arguments, separated by `,`. This is an example of an operation: `copy(@path, /x)`.
 
-This is the list of all operations:
+#### List of all operations:
   * `print`: prints something to the terminal (not to the printer)
   * `create`: creates a file, with its content as second argument
   * `mkdir`: creates a folder/directory
