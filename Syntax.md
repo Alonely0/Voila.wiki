@@ -1,5 +1,19 @@
-`$ voila DIRECTORY '<@VARIABLE | STRING> OPERATOR <@VARIABLE | STRING> [|| | && ANOTHER_CONDITIONAL ...] {UNSAFE? OPERATION1-CYCLE-1(ARG1 ARG1, ARG2) UNSAFE? OPERATION2-CYCLE-1(ARG1 ARG2) ...; UNSAFE? OPERATION1-CYCLE-2(ARG1, ARG2 ARG2, ARG3)...}'`
+***For help understanding a BNF spec, [read this](https://www.w3.org/Notation.html).***
 
-Voila's syntax is composed of a traditional conditional/multi-conditional statement, followed by the operations, delimited within curly brackets. These are separated into cycles. A cycle is an iteration between all directory files, the operations in every cycle are executed in parallel, and cycles are executed consecutively. Cycles are separated with `;`, and operations/functions arguments are separated with `,`. Variables' prefix is `@`, and its value changes to the file that is evaluating. For a more intuitive explanation, go to the "Examples" section.
+String ::= TEXT | [' "] RAWTEXT [' "]
+
+[Variable](https://github.com/Alonely0/Voila/wiki/Variables) ::= @[varname](https://github.com/Alonely0/Voila/wiki/Variables#available-variables) ; if the `varname` is invalid, it will be treated as string
+
+[Conditional](https://github.com/Alonely0/Voila/wiki/Conditionals#conditional-structure) ::= ( Literal [BIN_OP](https://github.com/Alonely0/Voila/wiki/Conditionals#operator-list) Literal *( [BIN_PREC](https://github.com/Alonely0/Voila/wiki/Conditionals#types-of-precedence) Conditional ) ) ; a basic binary conditional
+
+[Operation](https://github.com/Alonely0/Voila/wiki/Operations) ::= [[unsafe](https://github.com/Alonely0/Voila/wiki/Safety)] [FN](https://github.com/Alonely0/Voila/wiki/Operations#list-of-all-operations)(1#Literal) ; a regular function called with arguments inside parenthesis. Might contain an `unsafe` before itself.
+
+[Cycle](https://github.com/Alonely0/Voila/wiki/Cycles) ::= 1*Operation
+
+[Target](https://github.com/Alonely0/Voila/wiki/Targets) ::= Conditional { Cycle *(; Cycle ) }
+
+[Voila_script](https://github.com/Alonely0/Voila/wiki/Examples) ::= 1*Target
+
+Voila's syntax is composed of a binary conditional statement, followed by the operations, delimited within curly brackets. These are separated into cycles. A cycle is an iteration between all directory files, the operations in every cycle are executed if the file matches the conditional. Operations do execute in parallel, and cycles do execute consecutively. Cycles are separated with `;`, and operations' arguments are separated with `,`. Variables' prefix is `@`, and its value changes to the file that is evaluating. For a more intuitive explanation, go to the "Examples" section.
 
 This might seem a little confusing, but just keep reading, and you'll see how everything becomes saner.
