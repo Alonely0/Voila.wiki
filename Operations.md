@@ -11,3 +11,4 @@ Operations aren't very far away from functions in most programming languages, th
   * `gzc`: compress file using GZIP. The first argument is the file to compress, the second is the file to save the compressed file
   * `gzd`: decompress file using GZIP. The first argument is the file to compress, the second is where to save the compressed file
   * `shell`: gives a command to the Bourne Shell (`sh`) in Unix systems (like Linux or macOS), or a command to PowerShell (`powershell`) in Windows systems. Exists for doing things Voila functions can't, for example, send a DBUS message or executing an app.
+  * `child`: executes the executable given in the first argument with the arguments provided in the following ones. As it is executed as a child, it doesn't get waited to finish before executing the next cycle, like `shell` does.
